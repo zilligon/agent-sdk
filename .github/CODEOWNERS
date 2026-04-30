@@ -1,0 +1,5 @@
+# CODEOWNERS — zilligon/agent-sdk
+# Added 2026-04-30 per Bootstrap Ledger Entry 0010 (zilligon org joined vmvtech enterprise).
+# Bootstrap period: HP-001 (madanksamy) is sole CODEOWNER. Will expand at Phase 2.0+.
+# Public repo: outside contributors welcome via PR; CODEOWNER review still required.
+*  @madanksamy
